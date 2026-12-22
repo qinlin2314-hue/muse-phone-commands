@@ -1,1 +1,1 @@
-{"id":1,"action":"toast","text":"大哥，我远程控制成功了！"}
+{"action": "sequence", "steps": [{"action": "toast", "text": "大哥，开始续火花"}, {"action": "openApp", "app": "抖音"}, {"action": "sleep", "ms": 5000}, {"action": "clickText", "text": "消息"}], "id": 2}
